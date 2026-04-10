@@ -1,0 +1,26 @@
+# Credenciais — nunca versionar
+.env
+
+# Certificados e chaves — nunca versionar
+*.pfx
+*.p12
+cert.pem
+key.pem
+config/
+
+# Saída de consultas
+*.xml
+
+# Documentação PDF (binário grande)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor
+.DS_Store
+*.swp
